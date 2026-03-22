@@ -1,0 +1,84 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+/* Status badges */
+.badge-todo {
+  background: var(--color-todo);
+  color: var(--color-todo-text);
+}
+
+.badge-in-progress {
+  background: var(--color-in-progress-bg);
+  color: var(--color-in-progress);
+}
+
+.badge-in-review {
+  background: var(--color-in-review-bg);
+  color: var(--color-in-review);
+}
+
+.badge-done {
+  background: var(--color-done-bg);
+  color: var(--color-done);
+}
+
+/* Priority badges */
+.badge-critical {
+  background: #ffebe6;
+  color: var(--color-priority-critical);
+}
+
+.badge-high {
+  background: #ffebe6;
+  color: var(--color-priority-high);
+}
+
+.badge-medium {
+  background: #fff8e1;
+  color: #bf8700;
+}
+
+.badge-low {
+  background: var(--color-done-bg);
+  color: var(--color-priority-low);
+}
+
+.badge-lowest {
+  background: #f4f5f7;
+  color: var(--color-priority-lowest);
+}
+
+/* Type badges */
+.badge-bug {
+  background: #ffebe6;
+  color: var(--color-type-bug);
+}
+
+.badge-task {
+  background: #deebff;
+  color: var(--color-type-task);
+}
+
+.badge-story {
+  background: var(--color-done-bg);
+  color: var(--color-type-story);
+}
+
+.badge-epic {
+  background: #eae6ff;
+  color: var(--color-type-epic);
+}
+
+.badge-default {
+  background: #f4f5f7;
+  color: var(--color-text-secondary);
+}

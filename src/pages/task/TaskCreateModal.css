@@ -1,0 +1,35 @@
+.task-create-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.task-create-error {
+  background: #ffebe6;
+  color: #bf2600;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+  border: 1px solid #ffbdad;
+}
+
+.task-create-form .form-row {
+  display: flex;
+  gap: 16px;
+}
+
+.task-create-form .form-row .form-group {
+  flex: 1;
+}
+
+.task-create-form .form-textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.task-create-form .form-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 8px;
+}

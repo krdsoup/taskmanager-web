@@ -1,0 +1,121 @@
+.user-search {
+  position: relative;
+  width: 100%;
+}
+
+.user-search-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.user-search-icon {
+  position: absolute;
+  left: 12px;
+  color: var(--color-text-tertiary, #94a3b8);
+  pointer-events: none;
+}
+
+.user-search-input {
+  width: 100%;
+  padding: 8px 36px 8px 36px;
+  border: 1px solid var(--color-border-light, #e2e8f0);
+  border-radius: var(--radius-md, 6px);
+  font-size: 14px;
+  background: var(--color-surface, #fff);
+  color: var(--color-text-primary, #1e293b);
+  transition: border-color 0.15s;
+}
+
+.user-search-input:focus {
+  outline: none;
+  border-color: var(--color-primary, #3b82f6);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.user-search-input::placeholder {
+  color: var(--color-text-tertiary, #94a3b8);
+}
+
+.user-search-spinner {
+  position: absolute;
+  right: 12px;
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--color-border-light, #e2e8f0);
+  border-top-color: var(--color-primary, #3b82f6);
+  border-radius: 50%;
+  animation: user-search-spin 0.6s linear infinite;
+}
+
+@keyframes user-search-spin {
+  to { transform: rotate(360deg); }
+}
+
+.user-search-dropdown {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  background: var(--color-surface, #fff);
+  border: 1px solid var(--color-border-light, #e2e8f0);
+  border-radius: var(--radius-md, 6px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-height: 280px;
+  overflow-y: auto;
+  z-index: 100;
+}
+
+.user-search-empty {
+  padding: 16px;
+  text-align: center;
+  color: var(--color-text-tertiary, #94a3b8);
+  font-size: 13px;
+}
+
+.user-search-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: background-color 0.1s;
+}
+
+.user-search-item:hover {
+  background-color: var(--color-bg-hover, #f1f5f9);
+}
+
+.user-search-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--color-primary, #3b82f6);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.user-search-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.user-search-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-primary, #1e293b);
+}
+
+.user-search-meta {
+  font-size: 12px;
+  color: var(--color-text-tertiary, #94a3b8);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
